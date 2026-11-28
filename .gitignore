@@ -1,0 +1,7 @@
+# Your Wi-Fi password and Spotify keys live here. Never commit it.
+firmware/include/secrets.h
+
+# Build output
+firmware/.pio/
+.vscode/
+__pycache__/
